@@ -21,13 +21,20 @@ I build production systems end-to-end — from architecture and backend engineer
 
 ---
 
-## 🌿 AI & E-commerce Platforms
+## 🌿 AI Healthcare & E-commerce
 
 | Project | What it does | Technologies | Links |
 |---|---|---|---|
-| **Aranya Mantra** | Ayurvedic wellness e-commerce platform with an AI-powered Ayurvedic knowledge consultant. Includes product discovery and a RAG-based experience grounded in curated Ayurvedic and health knowledge. | Next.js, Express.js, PostgreSQL, pgvector, RAG, multi-LLM, Redis | [aranyamantra.com](https://aranyamantra.com) |
+| **Aranya Mantra** | Ayurvedic wellness e-commerce platform with an AI-powered healthcare and Ayurvedic consultation assistant. Developing a structured Ayurvedic dataset and RAG pipeline to ground responses in curated knowledge, including work around LangPrash. The AI orchestration layer coordinates multiple AI models, including MedGamma, for knowledge retrieval and response generation. The platform combines wellness content, product discovery and e-commerce. | Next.js, Express.js, PostgreSQL, pgvector, RAG, AI orchestration, multi-model integration, Redis | [aranyamantra.com](https://aranyamantra.com) |
 
-*The AI consultant is designed to provide informational wellness guidance, not medical diagnosis or a replacement for a qualified healthcare professional.*
+**Key engineering focus**
+- Structuring and preparing Ayurvedic knowledge datasets for retrieval-augmented generation (RAG).
+- Building a healthcare and Ayurvedic information assistant with source-grounded responses.
+- Orchestrating multiple AI models and model-specific workflows, including MedGamma.
+- Improving retrieval relevance, response quality, latency and token efficiency with vector search and Redis caching.
+- Connecting AI-assisted wellness discovery with the e-commerce experience.
+
+*The assistant is intended for informational and wellness support; it is not a substitute for professional medical diagnosis or treatment.*
 
 ---
 
@@ -66,13 +73,14 @@ I build production systems end-to-end — from architecture and backend engineer
 **AI & Retrieval**  
 ![RAG](https://img.shields.io/badge/RAG-6B7280?style=flat)
 ![Vector Search](https://img.shields.io/badge/Vector_Search-2563EB?style=flat)
+![AI Orchestration](https://img.shields.io/badge/AI_Orchestration-7C3AED?style=flat)
 ![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=flat&logo=nvidia&logoColor=white)
 
 **Cloud & DevOps**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
