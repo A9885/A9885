@@ -1,8 +1,8 @@
 # Hi, I'm Anjan Kumar 👋
 
 **Full-Stack Software Engineer** from Hyderabad, India 🇮🇳  
-I build production systems end-to-end — from architecture to AWS deployment.  
-13+ live products shipped across 7 industries in 2+ years.
+I build production systems end-to-end — from architecture and backend engineering to cloud deployment.  
+13+ live products shipped across 7 industries in nearly 3 years.
 
 ---
 
@@ -21,11 +21,21 @@ I build production systems end-to-end — from architecture to AWS deployment.
 
 ---
 
+## 🧠 AI & Developer Tools
+
+| Project | What it does | Technologies | Links |
+|---|---|---|---|
+| **AI Knowledge Inbox** | A personal knowledge base for saving notes and URLs, then asking questions with source-grounded answers and citations. Uses hybrid vector + keyword retrieval, embedding caching, and prompt-injection safeguards. | React, TypeScript, Node.js, Express, SQLite, Gemini, NVIDIA, RAG | [GitHub](https://github.com/A9885/knowledge-inbox-rag) |
+| **Job Feed Starter** | A job aggregation project that collects public ATS-board listings and filters for fresher, intern, and entry-level opportunities in India. Includes a GitHub Pages interface and a live-feed ingestion script. | Python, REST API, GitHub Actions, Greenhouse, Lever, Ashby | [GitHub](https://github.com/A9885/job-feed-starter) · [Live Demo](https://a9885.github.io/job-feed-starter/) |
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -42,6 +52,12 @@ I build production systems end-to-end — from architecture to AWS deployment.
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socket.io&logoColor=white)
 
+**AI & Retrieval**  
+![RAG](https://img.shields.io/badge/RAG-6B7280?style=flat)
+![Vector Search](https://img.shields.io/badge/Vector_Search-2563EB?style=flat)
+![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=flat&logo=nvidia&logoColor=white)
+
 **Cloud & DevOps**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
@@ -56,6 +72,7 @@ I build production systems end-to-end — from architecture to AWS deployment.
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 **Monitoring**  
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
@@ -98,7 +115,7 @@ I build production systems end-to-end — from architecture to AWS deployment.
 ## 📫 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/anjankumar18)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:anjannenavath987@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a91561373@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Signtral-000000?style=flat&logo=vercel&logoColor=white)](https://signtral.in)
 
 ---
