@@ -1,6 +1,6 @@
 # Hi, I'm Anjan Kumar 👋
 
-**Full-Stack Software Engineer** from Hyderabad, India 🇮🇳  
+**Full-Stack & AI Engineer** from Hyderabad, India 🇮🇳  
 I build production systems end-to-end — from architecture and backend engineering to cloud deployment.  
 13+ live products shipped across 7 industries in nearly 3 years.
 
@@ -18,6 +18,16 @@ I build production systems end-to-end — from architecture and backend engineer
 | **MedGlow** | HealthTech | React.js, Node.js, RBAC | [medglow.in](https://medglow.in) |
 | **Fly Buddy** | TravelTech | React.js, Node.js, AWS | [fly-buddy.com](https://fly-buddy.com) |
 | **ITPLCC** | SportsTech | React.js, WebSockets, Node.js | [itplcc.com](http://itplcc.com) |
+
+---
+
+## 🌿 AI & E-commerce Platforms
+
+| Project | What it does | Technologies | Links |
+|---|---|---|---|
+| **Aranya Mantra** | Ayurvedic wellness e-commerce platform with an AI-powered Ayurvedic knowledge consultant. Includes product discovery and a RAG-based experience grounded in curated Ayurvedic and health knowledge. | Next.js, Express.js, PostgreSQL, pgvector, RAG, multi-LLM, Redis | [aranyamantra.com](https://aranyamantra.com) |
+
+*The AI consultant is designed to provide informational wellness guidance, not medical diagnosis or a replacement for a qualified healthcare professional.*
 
 ---
 
@@ -42,6 +52,7 @@ I build production systems end-to-end — from architecture and backend engineer
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React.js-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
